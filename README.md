@@ -19,10 +19,6 @@ Passionate Web Developer specializing in building scalable, high-performance **S
 
 Here are some of the complete, production-ready web applications I have built:
 
-- 🛒 **Smart Egypt — Full E-Commerce Store (`Smart-egypt`)**
-  - Complete online store featuring product catalogs, dynamic filtering, shopping cart management, and Firebase integration.
-  - 🔗 [Smart-egypt](https://github.com/Ahmed-hashish04/Smart-egypt)
-
 - 🎓 **DORAK Web Platform (`DORAK-web`)**
   - Large-scale educational/course web platform built with a scalable React architecture and dynamic content management.
   - 🔗 [DORAK-web](https://github.com/Ahmed-hashish04/DORAK-web)
@@ -43,6 +39,10 @@ Here are some of the complete, production-ready web applications I have built:
   - Modern, responsive personal portfolio showcasing my projects, skills, and contact details.
   - 🌍 **Live Demo:** [https://hashish-portfolio.vercel.app](https://hashish-portfolio.vercel.app)
   - 🔗 [Source Code](https://github.com/Ahmed-hashish04/hashish-portfolio)
+
+- 🛒 **Smart Egypt — Full E-Commerce Store (`Smart-egypt`)**
+  - Complete online store featuring product catalogs, dynamic filtering, shopping cart management, and Firebase integration.
+  - 🔗 [Smart-egypt](https://github.com/Ahmed-hashish04/Smart-egypt)
 
 ---
 
