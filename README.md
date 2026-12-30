@@ -10,8 +10,8 @@ Passionate Web Developer specializing in building scalable, high-performance **S
 - **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3, Responsive Web Design, SPA Architecture, UI/UX Implementation
 - **Backend & Cloud (BaaS):** Firebase (Firestore, Realtime Database, Authentication, Hosting)
 - **State & Data Management:** CRUD Operations, REST APIs, JSON, Form Validation
-- **Systems & Dashboards:** Admin Panels, Role-Based Access Control, Booking Systems, POS & Accounting Logic, E-Commerce
-- **Tools & Workflow:** Git, GitHub, VS Code, Component-Based Architecture, Debugging & Performance Optimization
+- **Systems & Dashboards:** Admin Panels, Role-Based Access Control, Booking Systems, E-Commerce, Directory Platforms
+- **Tools & Workflow:** Git, GitHub, VS Code, Vercel, Component-Based Architecture, Debugging & Performance Optimization
 
 ---
 
@@ -19,32 +19,33 @@ Passionate Web Developer specializing in building scalable, high-performance **S
 
 Here are some of the complete, production-ready web applications I have built:
 
-- 🛒 **Full E-Commerce / Electronic Store (`Smart-egypt` / `fit-zone-store`)**
-  - My largest complete online store project featuring product catalogs, dynamic filtering, cart management, and Firebase integration.
-  - 🔗 [Smart-egypt](https://github.com/Ahmed-hashish04/Smart-egypt) | [fit-zone-store](https://github.com/Ahmed-hashish04/fit-zone-store)
+- 🛒 **Smart Egypt — Full E-Commerce Store (`Smart-egypt`)**
+  - Complete online store featuring product catalogs, dynamic filtering, shopping cart management, and Firebase integration.
+  - 🔗 [Smart-egypt](https://github.com/Ahmed-hashish04/Smart-egypt)
 
 - 🎓 **DORAK Web Platform (`DORAK-web`)**
-  - A large-scale educational/course web platform designed with a scalable React architecture and dynamic content management.
+  - Large-scale educational/course web platform built with a scalable React architecture and dynamic content management.
   - 🔗 [DORAK-web](https://github.com/Ahmed-hashish04/DORAK-web)
 
-- 🩺 **Integrated Doctor & Clinic System with Admin Dashboard (`Tapip-web`)**
-  - Complete healthcare booking and management system including patient appointments, doctor profiles, and a full admin control panel.
+- 🩺 **Integrated Doctor & Clinic System (`Tapip-web`)**
+  - Healthcare booking and management system with patient appointments, doctor profiles, and a full admin control panel.
   - 🔗 [Tapip-web](https://github.com/Ahmed-hashish04/Tapip-web)
 
-- 📊 **Integrated Accounting System (`mohasp`)**
-  - Full financial and accounting web application with data tracking, invoicing, and financial reporting dashboards.
-  - 🔗 [mohasp](https://github.com/Ahmed-hashish04/mohasp)
+- 🏢 **Company Directory Platform (`Dalil-Al-shrka`)**
+  - Business & company directory web application for browsing, listing, and managing companies and services efficiently.
+  - 🔗 [Dalil-Al-shrka](https://github.com/Ahmed-hashish04/Dalil-Al-shrka)
 
-- ☕ **Complete Cafe Management System (`roual-cafe`)**
-  - End-to-end cafe ordering and management platform with menu display, order handling, and admin control.
-  - 🔗 [roual-cafe](https://github.com/Ahmed-hashish04/roual-cafe)
+- ☕ **Cafe Ordering & Management System (`coffe`)**
+  - End-to-end cafe platform with menu display, order handling, and admin control panel.
+  - 🔗 [coffe](https://github.com/Ahmed-hashish04/coffe)
 
 - 🌐 **Personal Portfolio (`hashish-portfolio`)**
   - Modern, responsive personal portfolio showcasing my projects, skills, and contact details.
-  - 🔗 [hashish-portfolio](https://github.com/Ahmed-hashish04/hashish-portfolio)
+  - 🌍 **Live Demo:** [https://hashish-portfolio.vercel.app](https://hashish-portfolio.vercel.app)
+  - 🔗 [Source Code](https://github.com/Ahmed-hashish04/hashish-portfolio)
 
 ---
 
 ### 📫 Contact Me:
 - 📧 Email: [ahashish004@gmail.com](mailto:ahashish004@gmail.com)
-- 🌍 Portfolio: [hashish-portfolio](https://github.com/Ahmed-hashish04/hashish-portfolio)
+- 🌍 Portfolio: [https://hashish-portfolio.vercel.app](https://hashish-portfolio.vercel.app)
